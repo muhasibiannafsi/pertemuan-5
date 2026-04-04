@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ekstrakurikuler Sekolah</title>
+
+  <!-- Hubungkan ke file CSS eksternal -->
+  <link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+
+  <h1>Ekstrakurikuler Sekolah</h1>
+
+  <div class="container">
+
+    <!-- Robotik -->
+    <div class="card card-blue" onclick="toggleCard(this)">
+      <div class="card-header">
+        <img src="robot.jpg" />
+        <div class="title">Robotik</div>
+      </div>
+      <div class="description">
+        <p>Belajar membuat dan memprogram robot, melatih logika, kreativitas, dan problem solving berbasis teknologi.</p>
+      </div>
+    </div>
+
+    <!-- Pramuka -->
+    <div class="card card-red" onclick="toggleCard(this)">
+      <div class="card-header">
+        <img src="aku pramuka.jpg" />
+        <div class="title">Pramuka</div>
+      </div>
+      <div class="description">
+        <p>Membangun kemandirian, kedisiplinan, dan jiwa kepemimpinan melalui kegiatan alam dan kerja tim.</p>
+      </div>
+    </div>
+
+    <!-- Berenang -->
+    <div class="card card-cyan" onclick="toggleCard(this)">
+      <div class="card-header">
+        <img src="renang cuy.jpg" />
+        <div class="title">Berenang</div>
+      </div>
+      <div class="description">
+        <p>Melatih fisik, teknik renang, dan ketahanan tubuh sekaligus menjaga kesehatan.</p>
+      </div>
+    </div>
+
+    <!-- Voli -->
+    <div class="card card-blue" onclick="toggleCard(this)">
+      <div class="card-header">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b" />
+        <div class="title">Voli</div>
+      </div>
+      <div class="description">
+        <p>Mengembangkan kerja sama tim, strategi permainan, dan kemampuan fisik dalam olahraga bola voli.</p>
+      </div>
+    </div>
+
+    <!-- Web Manager -->
+    <div class="card card-red" onclick="toggleCard(this)">
+      <div class="card-header">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" />
+        <div class="title">Web Manager</div>
+      </div>
+      <div class="description">
+        <p>Belajar mengelola website, desain UI/UX, serta dasar frontend dan backend development.</p>
+      </div>
+    </div>
+
+    <!-- Jurnalistik -->
+    <div class="card card-cyan" onclick="toggleCard(this)">
+      <div class="card-header">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c" />
+        <div class="title">Jurnalistik</div>
+      </div>
+      <div class="description">
+        <p>Melatih kemampuan menulis, wawancara, dan peliputan berita secara profesional.</p>
+      </div>
+    </div>
+
+    <!-- Pencak Silat -->
+    <div class="card card-blue" onclick="toggleCard(this)">
+      <div class="card-header">
+        <img src="pencak.jpg" />
+        <div class="title">Pencak Silat</div>
+      </div>
+      <div class="description">
+        <p>Seni bela diri tradisional Indonesia yang melatih fisik, mental, dan kedisiplinan.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleCard(card) {
+      card.classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>
+
+
